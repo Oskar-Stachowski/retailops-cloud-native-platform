@@ -1,17 +1,17 @@
-fastapi==0.142.2
-uvicorn==0.54.0
-pydantic==2.13.5
+fastapi==0.165.1
+uvicorn==0.55.0
+pydantic==2.14.4
 
-confluent-kafka==2.15.1
+confluent-kafka==2.16.2
 jsonschema==4.26.0
 joblib==1.6.0
-psycopg[binary]==3.3.6
+psycopg[binary]==3.3.9
 prometheus-client==0.26.0
 scikit-learn==1.9.1
-SQLAlchemy==2.1.2
-alembic==1.20.0
+SQLAlchemy==2.1.9
+alembic==1.20.1
 
-opentelemetry-api==1.45.0
-opentelemetry-sdk==1.45.0
-opentelemetry-exporter-otlp-proto-http==1.45.0
+opentelemetry-api==1.45.3
+opentelemetry-sdk==1.45.3
+opentelemetry-exporter-otlp-proto-http==1.45.3
 opentelemetry-instrumentation-fastapi==0.66b0
